@@ -1,0 +1,41 @@
+{
+  "campaign_id": "spring_collection_2025",
+  "brand": {
+    "name": "UrbanStyle",
+    "primary_color": "#FF6B9D",
+    "secondary_color": "#C44569",
+    "logo_path": "brand/urbanstyle_logo.png"
+  },
+  "target_region": "Global",
+  "target_audience": "Fashion-forward millennials, 25-40, style-conscious",
+  "campaign_message": "Express your unique style with UrbanStyle's Spring Collection.",
+  "products": [
+    {
+      "id": "denim_jacket",
+      "name": "UrbanStyle Classic Denim Jacket",
+      "description": "Vintage-inspired denim jacket with modern fit and sustainable materials.",
+      "image_provider": "gemini"
+    },
+    {
+      "id": "sneakers",
+      "name": "UrbanStyle Pro Sneakers",
+      "description": "Comfortable everyday sneakers with bold color accents and premium comfort.",
+      "image_provider": "gemini"
+    },
+    {
+      "id": "backpack",
+      "name": "UrbanStyle Travel Backpack",
+      "description": "Stylish and functional backpack for urban adventures, water-resistant.",
+      "image_provider": "gemini"
+    }
+  ],
+  "settings": {
+    "aspect_ratios": ["1:1", "9:16", "16:9"],
+    "language": "en",
+    "legal_banned_terms": [
+      "guaranteed",
+      "100% effective"
+    ]
+  }
+}
+

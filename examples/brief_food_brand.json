@@ -1,0 +1,42 @@
+{
+  "campaign_id": "healthy_choices_2025",
+  "brand": {
+    "name": "FreshBites",
+    "primary_color": "#10B981",
+    "secondary_color": "#34D399",
+    "logo_path": "brand/freshbites_logo.png"
+  },
+  "target_region": "Europe",
+  "target_audience": "Health-conscious consumers, families, 30-50, wellness-focused",
+  "campaign_message": "Nourish your body with nature's best. FreshBites - Real food, real flavor.",
+  "products": [
+    {
+      "id": "protein_bar",
+      "name": "FreshBites Protein Bar",
+      "description": "Organic protein bar with nuts, seeds, and natural sweeteners. 15g protein per bar.",
+      "image_provider": "gemini"
+    },
+    {
+      "id": "smoothie_mix",
+      "name": "FreshBites Smoothie Mix",
+      "description": "Freeze-dried fruit and vegetable mix for quick, nutritious smoothies. No added sugar.",
+      "image_provider": "gemini"
+    },
+    {
+      "id": "granola",
+      "name": "FreshBites Artisan Granola",
+      "description": "Handcrafted granola with oats, honey, and mixed nuts. Perfect for breakfast or snacks.",
+      "image_provider": "gemini"
+    }
+  ],
+  "settings": {
+    "aspect_ratios": ["1:1", "9:16"],
+    "language": "en",
+    "legal_banned_terms": [
+      "cures disease",
+      "prevents illness",
+      "medical claim"
+    ]
+  }
+}
+

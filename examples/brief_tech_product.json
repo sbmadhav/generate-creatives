@@ -1,0 +1,35 @@
+{
+  "campaign_id": "tech_launch_q2_2025",
+  "brand": {
+    "name": "TechFlow",
+    "primary_color": "#6366F1",
+    "secondary_color": "#8B5CF6",
+    "logo_path": "brand/techflow_logo.png"
+  },
+  "target_region": "North America",
+  "target_audience": "Tech enthusiasts, early adopters, 25-45, professionals",
+  "campaign_message": "Innovation meets simplicity. Experience the future with TechFlow.",
+  "products": [
+    {
+      "id": "smartwatch",
+      "name": "TechFlow Pro Watch",
+      "description": "Advanced smartwatch with health tracking, GPS, and 7-day battery life.",
+      "image_provider": "gemini"
+    },
+    {
+      "id": "wireless_earbuds",
+      "name": "TechFlow Air Buds",
+      "description": "Premium wireless earbuds with active noise cancellation and 30-hour battery.",
+      "image_provider": "gemini"
+    }
+  ],
+  "settings": {
+    "aspect_ratios": ["16:9", "1:1"],
+    "language": "en",
+    "legal_banned_terms": [
+      "medical device",
+      "FDA approved"
+    ]
+  }
+}
+

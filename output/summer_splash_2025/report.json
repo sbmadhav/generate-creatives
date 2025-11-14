@@ -1,0 +1,113 @@
+{
+  "campaign_id": "summer_splash_2025",
+  "timestamp": "2025-11-14T07:21:04.210425",
+  "summary": {
+    "total_products": 2,
+    "assets_generated": 2,
+    "assets_reused": 0,
+    "provider_usage": {
+      "gemini": 2
+    },
+    "brand_checks_passed": 6,
+    "legal_checks_passed": 6,
+    "total_assets": 6
+  },
+  "assets": [
+    {
+      "product_id": "lemon_spark",
+      "aspect_ratio": "1:1",
+      "file_path": "lemon_spark/1x1/summer_splash_2025_lemon_spark_1x1.png",
+      "provider_used": "gemini",
+      "was_reused": false,
+      "brand_check": {
+        "logo_present": true,
+        "primary_color_used": true,
+        "is_compliant": true
+      },
+      "legal_check": {
+        "violations": [],
+        "is_compliant": true
+      }
+    },
+    {
+      "product_id": "lemon_spark",
+      "aspect_ratio": "9:16",
+      "file_path": "lemon_spark/9x16/summer_splash_2025_lemon_spark_9x16.png",
+      "provider_used": "gemini",
+      "was_reused": false,
+      "brand_check": {
+        "logo_present": true,
+        "primary_color_used": true,
+        "is_compliant": true
+      },
+      "legal_check": {
+        "violations": [],
+        "is_compliant": true
+      }
+    },
+    {
+      "product_id": "lemon_spark",
+      "aspect_ratio": "16:9",
+      "file_path": "lemon_spark/16x9/summer_splash_2025_lemon_spark_16x9.png",
+      "provider_used": "gemini",
+      "was_reused": false,
+      "brand_check": {
+        "logo_present": true,
+        "primary_color_used": true,
+        "is_compliant": true
+      },
+      "legal_check": {
+        "violations": [],
+        "is_compliant": true
+      }
+    },
+    {
+      "product_id": "berry_burst",
+      "aspect_ratio": "1:1",
+      "file_path": "berry_burst/1x1/summer_splash_2025_berry_burst_1x1.png",
+      "provider_used": "gemini",
+      "was_reused": false,
+      "brand_check": {
+        "logo_present": true,
+        "primary_color_used": true,
+        "is_compliant": true
+      },
+      "legal_check": {
+        "violations": [],
+        "is_compliant": true
+      }
+    },
+    {
+      "product_id": "berry_burst",
+      "aspect_ratio": "9:16",
+      "file_path": "berry_burst/9x16/summer_splash_2025_berry_burst_9x16.png",
+      "provider_used": "gemini",
+      "was_reused": false,
+      "brand_check": {
+        "logo_present": true,
+        "primary_color_used": true,
+        "is_compliant": true
+      },
+      "legal_check": {
+        "violations": [],
+        "is_compliant": true
+      }
+    },
+    {
+      "product_id": "berry_burst",
+      "aspect_ratio": "16:9",
+      "file_path": "berry_burst/16x9/summer_splash_2025_berry_burst_16x9.png",
+      "provider_used": "gemini",
+      "was_reused": false,
+      "brand_check": {
+        "logo_present": true,
+        "primary_color_used": true,
+        "is_compliant": true
+      },
+      "legal_check": {
+        "violations": [],
+        "is_compliant": true
+      }
+    }
+  ]
+}

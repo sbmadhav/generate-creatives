@@ -1,0 +1,15 @@
+# ADK ignore file - exclude these directories from agent discovery
+venv/
+output/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cursor/
+examples/
+assets/
+campaign_pipeline/
+*.egg-info/
+dist/
+build/
+.git/
+

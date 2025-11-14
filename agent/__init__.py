@@ -1,0 +1,8 @@
+"""
+ADK Agent integration for creative automation pipeline.
+"""
+
+from agent.agent import root_agent
+
+__all__ = ["root_agent"]
+

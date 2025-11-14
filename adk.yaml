@@ -1,0 +1,13 @@
+# Google ADK Agent Configuration
+# This file configures the root agent for the creative automation pipeline
+
+agent:
+  name: creative_automation_agent
+  description: "An agent that generates brand-consistent creatives from campaign briefs using GenAI"
+  model: nano-banana
+  module: agent
+  root_agent: root_agent
+  tools:
+    - run_campaign
+    - regenerate_image
+

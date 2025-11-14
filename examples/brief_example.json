@@ -1,0 +1,35 @@
+{
+  "campaign_id": "summer_splash_2025",
+  "brand": {
+    "name": "AquaFizz",
+    "primary_color": "#0077FF",
+    "secondary_color": "#00D4AA",
+    "logo_path": "brand/aquafizz_logo.png"
+  },
+  "target_region": "India",
+  "target_audience": "Urban young adults, 18-30, mobile-first",
+  "campaign_message": "Stay hydrated, stay healthy. AquaFizz - Zero sugar, maximum refreshment for your active lifestyle.",
+  "products": [
+    {
+      "id": "lemon_spark",
+      "name": "AquaFizz Lemon Spark",
+      "description": "Lemon-flavored sparkling water soda can with zero sugar, zero calories, and natural lemon essence.",
+      "image_provider": "gemini"
+    },
+    {
+      "id": "berry_burst",
+      "name": "AquaFizz Berry Burst",
+      "description": "Mixed berry sparkling water soda can with zero sugar, zero calories, and natural berry flavors.",
+      "image_provider": "gemini"
+    }
+  ],
+  "settings": {
+    "aspect_ratios": ["1:1", "9:16", "16:9"],
+    "language": "en",
+    "legal_banned_terms": [
+      "guaranteed weight loss",
+      "clinically proven to cure"
+    ]
+  }
+}
+
